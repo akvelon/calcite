@@ -1,0 +1,126 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :buildSrc:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:compileKotlin NO-SOURCE
+> Task :buildSrc:compileJava NO-SOURCE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+> Task :buildSrc:asmchecker:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:asmchecker:compileKotlin UP-TO-DATE
+> Task :buildSrc:asmchecker:compileJava NO-SOURCE
+> Task :buildSrc:asmchecker:pluginDescriptors UP-TO-DATE
+> Task :buildSrc:asmchecker:processResources UP-TO-DATE
+> Task :buildSrc:asmchecker:classes UP-TO-DATE
+> Task :buildSrc:asmchecker:jar UP-TO-DATE
+> Task :buildSrc:buildext:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:buildext:compileKotlin UP-TO-DATE
+> Task :buildSrc:buildext:compileJava NO-SOURCE
+> Task :buildSrc:buildext:pluginDescriptors UP-TO-DATE
+> Task :buildSrc:buildext:processResources UP-TO-DATE
+> Task :buildSrc:buildext:classes UP-TO-DATE
+> Task :buildSrc:buildext:jar UP-TO-DATE
+> Task :buildSrc:fmpp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:fmpp:compileKotlin UP-TO-DATE
+> Task :buildSrc:fmpp:compileJava NO-SOURCE
+> Task :buildSrc:fmpp:pluginDescriptors UP-TO-DATE
+> Task :buildSrc:fmpp:processResources UP-TO-DATE
+> Task :buildSrc:fmpp:classes UP-TO-DATE
+> Task :buildSrc:fmpp:jar UP-TO-DATE
+> Task :buildSrc:javacc:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:javacc:compileKotlin UP-TO-DATE
+> Task :buildSrc:javacc:compileJava NO-SOURCE
+> Task :buildSrc:javacc:pluginDescriptors UP-TO-DATE
+> Task :buildSrc:javacc:processResources UP-TO-DATE
+> Task :buildSrc:javacc:classes UP-TO-DATE
+> Task :buildSrc:javacc:jar UP-TO-DATE
+
+> Configure project :
+Building Apache Calcite 1.43.0-SNAPSHOT
+
+> Task :annotations:compileJava UP-TO-DATE
+> Task :core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:fmppMain UP-TO-DATE
+> Task :core:javaCCMain UP-TO-DATE
+> Task :core:versionClass UP-TO-DATE
+> Task :linq4j:compileJava UP-TO-DATE
+> Task :core:compileKotlin NO-SOURCE
+> Task :core:compileJava UP-TO-DATE
+> Task :core:processResources UP-TO-DATE
+> Task :core:classes UP-TO-DATE
+> Task :core:jandexMain UP-TO-DATE
+> Task :core:processJandexIndex NO-SOURCE
+> Task :core:jar UP-TO-DATE
+> Task :testkit:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :testkit:compileKotlin UP-TO-DATE
+> Task :testkit:compileJava UP-TO-DATE
+> Task :testkit:processResources NO-SOURCE
+> Task :testkit:classes UP-TO-DATE
+> Task :testkit:jandexMain UP-TO-DATE
+> Task :testkit:processJandexIndex NO-SOURCE
+> Task :testkit:jar UP-TO-DATE
+> Task :linq4j:processResources NO-SOURCE
+> Task :linq4j:classes UP-TO-DATE
+> Task :linq4j:jandexMain UP-TO-DATE
+> Task :linq4j:processJandexIndex NO-SOURCE
+> Task :linq4j:jar UP-TO-DATE
+> Task :annotations:processResources NO-SOURCE
+> Task :annotations:classes UP-TO-DATE
+> Task :annotations:jandexMain UP-TO-DATE
+> Task :annotations:processJandexIndex NO-SOURCE
+> Task :annotations:jar UP-TO-DATE
+> Task :core:fmppTest UP-TO-DATE
+> Task :core:javaCCTest UP-TO-DATE
+> Task :core:compileTestKotlin UP-TO-DATE
+> Task :core:compileTestJava UP-TO-DATE
+> Task :core:processTestResources UP-TO-DATE
+> Task :core:testClasses UP-TO-DATE
+
+> Task :core:test
+          0.8sec,    1 completed,   0 failed,   0 skipped, org.apache.calcite.test.LintTest
+          0.8sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.sql.type.SqlTypeFactoryTest > testNestedGeographyTypeCopies(boolean)
+          0.8sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.sql.type.SqlTypeFactoryTest > testGeographyGenericCastEligibility(boolean)
+          1.6sec,    9 completed,   0 failed,   0 skipped, org.apache.calcite.sql.type.SqlTypeFactoryTest
+          2.1sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.sql.parser.SqlUnParserTest
+          2.2sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.sql.parser.parserextensiontesting.ExtensionSqlParserTest
+          2.2sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.sql.parser.CoreSqlParserTest
+          0.7sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.test.SqlValidatorTest > testGeographyCasts(boolean)
+          1.5sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.test.SqlValidatorTest > testGeographyConstructors(boolean)
+          1.8sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.test.SqlValidatorTest > testGeographyEquality(boolean)
+          0.1sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.test.SqlValidatorTest > testGeographyInsert(boolean)
+          2.5sec, org.apache.calcite.rex.RexBuilderTest > testGeographyLocalComparisonBoundary()
+          2.6sec, org.apache.calcite.rex.RexBuilderTest > testGeographyLocalHashJoinBoundary()
+          0.8sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.test.SqlValidatorTest > testGeographyCommonType(boolean)
+          3.2sec, org.apache.calcite.rex.RexBuilderTest > testGeographyLocalCollectionEqualityBoundary()
+          3.4sec,    4 completed,   0 failed,   0 skipped, org.apache.calcite.rex.RexBuilderTest
+          3.4sec,   24 completed,   0 failed,   0 skipped, org.apache.calcite.test.SqlValidatorTest
+          3.2sec, org.apache.calcite.rel.externalize.RelJsonTest > testGeographyPlanRoundTrip()
+          4.0sec,    2 completed,   0 failed,   0 skipped, org.apache.calcite.rel.externalize.RelJsonTest
+          4.2sec, org.apache.calcite.test.JdbcTest > testGeographyLocalScanRejected()
+          4.3sec, org.apache.calcite.test.JdbcTest > testGeographyRuntimeBoundary()
+          4.6sec, org.apache.calcite.test.JdbcTest > testGeographyAccessors()
+          5.1sec, org.apache.calcite.test.JdbcTest > testGeographyTableRuntimeBoundary()
+          5.5sec,    4 completed,   0 failed,   0 skipped, org.apache.calcite.test.JdbcTest
+         10.8sec,   50 completed,   0 failed,   0 skipped, Gradle Test Run :core:test
+
+> Task :server:fmppMain UP-TO-DATE
+> Task :server:javaCCMain UP-TO-DATE
+> Task :server:compileJava FROM-CACHE
+> Task :server:processResources NO-SOURCE
+> Task :server:classes UP-TO-DATE
+> Task :server:jandexMain UP-TO-DATE
+> Task :server:processJandexIndex NO-SOURCE
+> Task :server:compileTestJava UP-TO-DATE
+> Task :server:processTestResources UP-TO-DATE
+> Task :server:testClasses UP-TO-DATE
+
+> Task :server:test
+          1.8sec,    3 completed,   0 failed,   0 skipped, org.apache.calcite.test.ServerParserTest
+          1.8sec,    3 completed,   0 failed,   0 skipped, org.apache.calcite.test.ServerUnParserTest
+          3.9sec,    6 completed,   0 failed,   0 skipped, Gradle Test Run :server:test
+
+> Task :gitProps
+> Task :rat FROM-CACHE
+
+BUILD SUCCESSFUL in 49s
+49 actionable tasks: 3 executed, 2 from cache, 44 up-to-date

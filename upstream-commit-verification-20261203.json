@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-03",
+  "upstream_head": "263791b41aaa4f508a91b0362f5942033e3fe3f1",
+  "fully_tested_experiment": "4e65a2f2e57aff0086673d431b98b2761490e32a",
+  "only_tree_difference": [
+    "GEOGRAPHY-INDEPENDENCE-EXPERIMENT.md"
+  ],
+  "fresh_focused_and_commit_lint_cases": [
+    {
+      "class": "org.apache.calcite.rel.externalize.RelJsonTest",
+      "name": "testGeographyTypeMetadataRoundTrip()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.rel.externalize.RelJsonTest",
+      "name": "testGeographyPlanRoundTrip()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.rex.RexBuilderTest",
+      "name": "testGeographyLiteralBoundary()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.rex.RexBuilderTest",
+      "name": "testGeographyLocalComparisonBoundary()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.rex.RexBuilderTest",
+      "name": "testGeographyLocalHashJoinBoundary()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.rex.RexBuilderTest",
+      "name": "testGeographyLocalCollectionEqualityBoundary()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.parser.CoreSqlParserTest",
+      "name": "testGeographyUnsupportedSyntax()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.parser.CoreSqlParserTest",
+      "name": "testGeographyConformance()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.parser.parserextensiontesting.ExtensionSqlParserTest",
+      "name": "testGeographyUnsupportedSyntax()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.parser.parserextensiontesting.ExtensionSqlParserTest",
+      "name": "testGeographyConformance()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.parser.SqlUnParserTest",
+      "name": "testGeographyUnsupportedSyntax()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.parser.SqlUnParserTest",
+      "name": "testGeographyConformance()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.type.SqlTypeFactoryTest",
+      "name": "testGeographyRejectsPrecisionAndScale()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.type.SqlTypeFactoryTest",
+      "name": "[1] false",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.type.SqlTypeFactoryTest",
+      "name": "[2] true",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.type.SqlTypeFactoryTest",
+      "name": "[1] false",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.type.SqlTypeFactoryTest",
+      "name": "[2] true",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.type.SqlTypeFactoryTest",
+      "name": "testGeographyTypeRegistration()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.type.SqlTypeFactoryTest",
+      "name": "testGeographyTypeCopiesAndNullability()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.type.SqlTypeFactoryTest",
+      "name": "testGeographyCommonTypes()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.sql.type.SqlTypeFactoryTest",
+      "name": "testGeographyCustomCastRule()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.JdbcTest",
+      "name": "testGeographyLocalScanRejected()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.JdbcTest",
+      "name": "testGeographyRuntimeBoundary()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.JdbcTest",
+      "name": "testGeographyAccessors()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.JdbcTest",
+      "name": "testGeographyTableRuntimeBoundary()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.LintTest",
+      "name": "testLintLog()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[1] false",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[2] true",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyType()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[2] true",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[1] false",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[2] true",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[1] false",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyTypeSpec()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[1] false",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[2] true",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyArrayExtrema()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyIdentifiers()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyOrderedAggregate()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyOrderingClauses()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyHashKeys()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyOrderingOperators()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyAccessorTypes()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyComparisonSqlToRel()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyPlannerTypes()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[1] false",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "[2] true",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographySqlRoundTrip()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyFilterProjectTranspose()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.SqlValidatorTest",
+      "name": "testGeographyPlannerRewrites()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.ServerParserTest",
+      "name": "testGeographyUnsupportedSyntax()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.ServerParserTest",
+      "name": "testGeographyConformance()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.ServerParserTest",
+      "name": "testCreateTableGeographyTypes()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.ServerUnParserTest",
+      "name": "testGeographyUnsupportedSyntax()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.ServerUnParserTest",
+      "name": "testGeographyConformance()",
+      "passed": true
+    },
+    {
+      "class": "org.apache.calcite.test.ServerUnParserTest",
+      "name": "testCreateTableGeographyTypes()",
+      "passed": true
+    }
+  ],
+  "rat": "PASS (FROM-CACHE)",
+  "log_sha256": "4d40fccf0a6acdf3faa828b7fbe8ea281b52e2f9e5d1ff19f121eb958c854c84"
+}
